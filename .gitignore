@@ -1,0 +1,8 @@
+# Auto-generated .gitignore for types: General
+# General
+.DS_Store
+thumbs.db
+.vscode/
+.idea/
+*.log
+.env
